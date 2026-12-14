@@ -17,7 +17,6 @@ This repository is for **bug reports and feature requests**. The mod's source co
 | Minecraft | 1.21.1 |
 | NeoForge | 21.1.229 or newer |
 | ProtoManly's Weather (PMWeather) | 0.17 or newer |
-| Veil | Required by PMWeather |
 
 Install Storm Desk on the **server and on every player's game**.
 
