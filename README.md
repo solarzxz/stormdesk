@@ -4,7 +4,7 @@
 
 This repository is for **bug reports and feature requests**. The mod's source code isn't published here.
 
-**Download:** [Modrinth](https://modrinth.com/mod/stormdesk) · [CurseForge](CURSEFORGE-LINK) (NOT ON CURSEFORGE YET, although there are more mentions of it on this page.)
+**Download:** [Modrinth](https://modrinth.com/mod/stormdesk) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stormdesk/)
 
 > Not related to the "EAS Addon for ProtoManly's Weather Mod", which is a different mod by a different author.
 
